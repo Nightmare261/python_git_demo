@@ -4,5 +4,9 @@ def add(a,b):
 def sub(a,b):
     return a-b
 
+def div(a,b):
+    return a/b
+
 print(add(5,5))
 print(sub(3,2))
+print(div(3,3))
